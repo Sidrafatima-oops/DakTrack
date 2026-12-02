@@ -1,0 +1,164 @@
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 16px;
+  background: linear-gradient(135deg, #edf4ff, #dceaff);
+  font-family: inherit;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 38px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(16, 43, 80, 0.12);
+}
+
+.auth-back {
+  border: none;
+  background: none;
+  color: #315b91;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.auth-logo {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  background: #102b50;
+  color: white;
+  font-size: 27px;
+  font-weight: 800;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.auth-card h1 {
+  color: #102b50;
+  font-size: 29px;
+  margin: 0 0 8px;
+}
+
+.auth-subtitle {
+  color: #718096;
+  margin-bottom: 28px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-card label {
+  color: #243b59;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #d9e2ef;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+
+.auth-card input:focus {
+  border-color: #3478c5;
+  box-shadow: 0 0 0 3px rgba(52, 120, 197, 0.1);
+}
+
+.auth-submit {
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 9px;
+  background: #102b50;
+  color: white;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.auth-submit:hover {
+  background: #1d4778;
+}
+
+.auth-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-error {
+  color: #dc2626;
+  font-size: 13px;
+}
+
+.auth-switch {
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+  margin-top: 24px;
+}
+
+.auth-switch button {
+  border: none;
+  background: none;
+  color: #2563a6;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 26px 20px;
+  }
+}
+.auth-forgot {
+  align-self: flex-end;
+  border: none;
+  background: transparent;
+  color: #2563a6;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: -5px;
+  margin-bottom: 12px;
+}
+
+.auth-forgot:hover {
+  text-decoration: underline;
+}
+.password-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.password-field input {
+  width: 100%;
+  padding-right: 65px;
+}
+
+.password-field button {
+  position: absolute;
+  right: 12px;
+  border: none;
+  background: transparent;
+  color: #2563a6;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}

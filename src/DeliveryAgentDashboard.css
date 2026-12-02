@@ -1,0 +1,366 @@
+
+
+/* =========================================
+   DAKTRACK - DELIVERY AGENT DASHBOARD
+   Professional Logistics Management UI
+========================================= */
+
+.agent-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #172554;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+/* SIDEBAR */
+
+.agent-sidebar {
+  width: 255px;
+  min-width: 255px;
+  background: #101d35;
+  color: white;
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 4px 0 18px rgba(15, 23, 42, 0.08);
+}
+
+.agent-sidebar h2 {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin: 0 0 35px;
+  color: #60a5fa;
+}
+
+.agent-label {
+  color: #8292ad;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0 0 12px;
+}
+
+.agent-sidebar a {
+  text-decoration: none;
+  color: #c5d0e0;
+  padding: 14px 16px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+  border: 1px solid transparent;
+}
+
+.agent-sidebar a:hover {
+  background: #1c3152;
+  color: white;
+  transform: translateX(3px);
+}
+
+.agent-sidebar a.agent-active {
+  background: #244b83;
+  color: white;
+  border-color: #3769a8;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* MAIN CONTENT */
+
+.agent-main {
+  flex: 1;
+  min-width: 0;
+  padding: 36px 40px;
+}
+
+.agent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 34px;
+}
+
+.agent-header h1 {
+  font-size: 29px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+  margin: 0 0 9px;
+  color: #14213d;
+}
+
+.agent-header p,
+.agent-section-heading p {
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.agent-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 650;
+  color: #334155;
+  background: white;
+  padding: 9px 14px;
+  border-radius: 30px;
+  border: 1px solid #e8edf5;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.agent-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb, #60a5fa);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+/* STATISTICS */
+
+.agent-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.agent-stat-card {
+  background: white;
+  padding: 26px 24px;
+  border-radius: 14px;
+  border: 1px solid #e9eef5;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.035);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.agent-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.agent-stat-card p {
+  color: #718096;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.agent-stat-card h2 {
+  font-size: 32px;
+  font-weight: 750;
+  margin: 15px 0 0;
+  color: #1d4ed8;
+}
+
+/* DELIVERIES SECTION */
+
+.agent-deliveries {
+  background: white;
+  padding: 27px;
+  border-radius: 15px;
+  border: 1px solid #e9eef5;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.035);
+}
+
+.agent-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.agent-section-heading h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 7px;
+  color: #172554;
+}
+
+.agent-section-heading span {
+  background: #eaf2ff;
+  color: #1d4ed8;
+  padding: 10px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* TABLE */
+
+.agent-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #edf0f5;
+  border-radius: 10px;
+}
+
+.agent-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.agent-table th {
+  background: #f6f8fc;
+  color: #64748b;
+  text-align: left;
+  padding: 17px 14px;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.agent-table td {
+  padding: 17px 14px;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 13px;
+  color: #475569;
+  white-space: nowrap;
+}
+
+.agent-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.agent-table tbody tr:hover {
+  background: #f8faff;
+}
+
+.agent-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.agent-table td:first-child {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+/* STATUS DROPDOWN */
+
+.agent-table select {
+  padding: 9px 12px;
+  border: 1px solid #dce4ef;
+  border-radius: 7px;
+  background: #f8fafc;
+  color: #1e3a5f;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.agent-table select:hover {
+  border-color: #60a5fa;
+}
+
+.agent-table select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* DELIVERY INSTRUCTIONS */
+
+.agent-notice {
+  background: linear-gradient(120deg, #eaf2ff, #f3f7ff);
+  padding: 23px 25px;
+  border-radius: 12px;
+  margin-top: 25px;
+  border-left: 4px solid #2563eb;
+}
+
+.agent-notice h3 {
+  margin: 0 0 10px;
+  color: #1e40af;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.agent-notice p {
+  color: #52647c;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1150px) {
+  .agent-main {
+    padding: 30px 25px;
+  }
+}
+
+@media (max-width: 900px) {
+  .agent-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .agent-dashboard {
+    flex-direction: column;
+  }
+
+  .agent-sidebar {
+    width: 100%;
+    min-width: 0;
+    padding: 20px;
+    gap: 8px;
+  }
+
+  .agent-sidebar h2 {
+    margin-bottom: 12px;
+  }
+
+  .agent-sidebar a {
+    padding: 11px 13px;
+  }
+
+  .agent-main {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 550px) {
+  .agent-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .agent-header h1 {
+    font-size: 24px;
+  }
+
+  .agent-stats {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .agent-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .agent-deliveries {
+    padding: 17px;
+  }
+
+  .agent-notice {
+    padding: 19px;
+  }
+}
